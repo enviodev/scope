@@ -12,11 +12,11 @@ To install the dependencies:
 pnpm install
 ```
 
-To build the indexer:
+To generate types and type-check the indexer (requires Node.js 22.15 or newer):
 
 ```
 pnpm run codegen
-pnpm run build
+pnpm run typecheck
 ```
 
 To run the indexer locally:
